@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/Alerts.tsx","./src/components/CurrentWeather.tsx","./src/components/DailyForecast.tsx","./src/components/Header.tsx","./src/components/HourlyForecast.tsx","./src/components/RadarPage.tsx","./src/components/Sidebar.tsx","./src/utils/mockData.ts"],"version":"5.9.3"}
